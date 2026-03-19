@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, ich bin Marcel 👋
 
-<!--
-**Marcel-Bauer92/Marcel-Bauer92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+aktuell in der Weiterbildung zum Maschinenbautechniker.
+Ich lerne Programmieren in meiner Freizeit um diese Fähigkeit mit meinem technischen Hintergrund kombinieren zu können.
 
-Here are some ideas to get you started:
+Speziell lerne ich gerade Python um diese Kenntnisse dann in die Industrie einzubringen, desweiteren lerne ich das Programmieren von SPS und PLC in meienr Weiterbildung zum Maschinenbautechniker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ich bin vor kurzem auf Linux umgestiegen und erlerne dort gerade die Basics um mit dem System Handlungssicher arbeiten zu können.
+
+Im Anschluss möchte ich mich dann noch mit den Sprachen HTML, CSS und JavaScript bechäftigen.
+
+## 🔧 Skills & Technologien
+
+- **Python** — CLI Tools, Automatisierung
+- **SPS / PLC** — CodeSys, FUP
+- **CAN Bus** — Differenzialsignale, Fahrzeugnetzwerke (theoretische Kenntnisse geammelt)
+- **Linux** — Terminal, Ubuntu
+
+
+## 🚀 Projekte
+
+| Projekt | Beschreibung | Link |
+|---|---|---|
+| Taschenrechner | CLI Taschenrechner in Python | [→](https://github.com/Marcel-Bauer92/python-projects) |
+
+## 📫 Kontakt
+
+- GitHub: [@Marcel-Bauer92](https://github.com/Marcel-Bauer92)
+
+---
+*Momentan lerne ich Python und Linux — mehr Projekte folgen.*
