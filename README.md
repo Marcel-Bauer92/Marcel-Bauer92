@@ -1,11 +1,10 @@
 # Hi, ich bin Marcel 👋
 
-aktuell in der Weiterbildung zum Maschinenbautechniker.
+aktuell mach ich eine schulische Weiterbildung zum Maschinenbautechniker.
 Ich lerne Programmieren in meiner Freizeit um diese Fähigkeit mit meinem technischen Hintergrund kombinieren zu können.
-
 Speziell lerne ich gerade Python um diese Kenntnisse dann in die Industrie einzubringen, desweiteren lerne ich das Programmieren von SPS und PLC in meienr Weiterbildung zum Maschinenbautechniker.
 
-Ich bin vor kurzem auf Linux umgestiegen und erlerne dort gerade die Basics um mit dem System Handlungssicher arbeiten zu können.
+Ich bin vor kurzem auf Linux umgestiegen und lerne dort gerade die Basics um mit dem System Handlungssicher arbeiten zu können.
 
 Im Anschluss möchte ich mich dann noch mit den Sprachen HTML, CSS und JavaScript bechäftigen.
 
