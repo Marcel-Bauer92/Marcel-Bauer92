@@ -1,12 +1,11 @@
 # Hi, ich bin Marcel 👋
 
-aktuell mach ich eine schulische Weiterbildung zum Maschinenbautechniker.
+aktuell mach ich eine Ausbildung zum Fachinformatiker für Systemintegration.
 Ich lerne Programmieren in meiner Freizeit um diese Fähigkeit mit meinem technischen Hintergrund kombinieren zu können.
-Speziell lerne ich gerade Python um diese Kenntnisse dann in die Industrie einzubringen, desweiteren lerne ich das Programmieren von SPS und PLC in meienr Weiterbildung zum Maschinenbautechniker.
+Privat habe ich mit Python angefangen zu Programmieren, in der Ausbildung arbeite ich mit den Programmiersprachen Java und C#.
 
 Ich bin vor kurzem auf Linux umgestiegen und lerne dort gerade die Basics um mit dem System handlungssicher arbeiten zu können.
 
-Im Anschluss möchte ich mich dann noch mit den Sprachen HTML, CSS und JavaScript bechäftigen.
 
 ## 🔧 Skills & Technologien
 
